@@ -65,3 +65,7 @@ Simulated regime-switching paths (own generator, seeded): 64 paths,
 Run: `node backtest.mjs` (Node 22+; verified on Node 24, no errors).
 These numbers describe the local simulator only — not the desk's
 generator, costs, or head strategy.
+
+[![make.fun · desk-sharpe-climb-20261224](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261224/jack77882009-a11y/sharpe-strategy/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261224/jack77882009-a11y/sharpe-strategy/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
